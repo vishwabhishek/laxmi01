@@ -41,8 +41,8 @@ describe('Tier 4: Real-World Application Scenarios (Journeys 1–6)', () => {
 
     // Step 2: PMC verifies H1 and commercial hero positioning
     const homeHeadings = getHeadings(homeHtml);
-    assert.ok(homeHeadings.h1.includes('Turnkey Interior Fit-Outs & Architectural Joinery'));
-    assert.ok(homeHtml.includes('25+ years of site leadership delivering turnkey fit-outs'));
+    assert.ok(homeHeadings.h1.includes('Carpentry & Furniture Execution for Commercial Projects'));
+    assert.ok(homeHtml.includes('We build furniture, joinery and carpentry work for offices and data centres.'));
 
     // Step 3: PMC checks trust line credentials
     assert.ok(homeHtml.includes('GST-registered · Mumbai-based · Pan-India deployment'));

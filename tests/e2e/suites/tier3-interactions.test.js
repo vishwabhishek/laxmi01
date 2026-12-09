@@ -49,12 +49,12 @@ describe('Tier 3: Pairwise Combinatorial Interactions (T3-INT-01 to T3-INT-15)',
   // T3-INT-01: Navigation ↔ Service Detail ↔ Project Detail Loop
   it('T3-INT-01: Navigation loop (Home -> Services -> Turnkey -> Project -> Portfolio -> Home) resolves 200', async () => {
     const steps = [
-      { path: '/', expectedText: 'Turnkey Interior Fit-Outs' },
+      { path: '/', expectedText: 'Carpentry &amp; Furniture Execution for Commercial Projects' },
       { path: '/services', expectedText: 'Commercial Fit-Outs & Specialist Joinery' },
       { path: '/services/turnkey-interiors', expectedText: 'Turnkey Fit-Outs' },
       { path: '/projects/4life-andheri', expectedText: '4Life Corporate Office' },
       { path: '/portfolio', expectedText: 'Executed Fit-Out Projects' },
-      { path: '/', expectedText: 'Turnkey Interior Fit-Outs' }
+      { path: '/', expectedText: 'Carpentry &amp; Furniture Execution for Commercial Projects' }
     ];
 
     for (const step of steps) {

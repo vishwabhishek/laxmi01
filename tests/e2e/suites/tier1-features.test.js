@@ -360,9 +360,10 @@ describe('Tier 1: Feature Coverage (Features 1–25)', () => {
       const res = await defaultClient.get('/');
       const html = await res.text();
       const headings = getHeadings(html);
-      assert.ok(headings.h1.includes('Turnkey Interior Fit-Outs & Architectural Joinery'));
-      assert.ok(html.includes('25+ years of site leadership delivering turnkey fit-outs'));
-      assert.ok(html.includes('Led on-site by our Founder & Principal Supervisor.'));
+      assert.ok(headings.h1.includes('Carpentry & Furniture Execution for Commercial Projects'));
+      assert.ok(html.includes('We build furniture, joinery and carpentry work for offices and data centres.'));
+      assert.ok(html.includes('CARPENTRY &amp; FURNITURE CONTRACTORS'));
+      assert.ok(!html.includes('hero-layout-one-link-wrapper'), 'Right hero glass card must be removed');
     });
 
     it('T1-F06-03: Home hero buttons link to /contact and /about', async () => {

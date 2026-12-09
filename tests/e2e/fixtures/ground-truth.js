@@ -92,9 +92,10 @@ export const SERVICE_NAV_ITEMS = [
 export const GROUND_TRUTH_PAGES = {
   '/': {
     seoTitle: 'Turnkey Fit-Outs & Architectural Joinery | Laxmi Enterprises',
-    h1: 'Turnkey Interior Fit-Outs & Architectural Joinery',
-    heroText: '25+ years of site leadership delivering turnkey fit-outs, architectural joinery and modular workstations for EPC contractors, PMCs, corporates and developers.',
-    tagline: 'Led on-site by our Founder & Principal Supervisor.',
+    h1: 'Carpentry & Furniture Execution for Commercial Projects',
+    heroText: 'We build furniture, joinery and carpentry work for offices and data centres. GST registered. Projects across India.',
+    eyebrow: 'CARPENTRY & FURNITURE CONTRACTORS · MUMBAI',
+    logoTagline: 'CARPENTRY & FURNITURE CONTRACTORS',
     heroButtons: ['Get a Quote', 'Learn More About Us'],
     companyProfile: {
       h2: 'Company Profile',

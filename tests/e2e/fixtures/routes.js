@@ -11,7 +11,7 @@ export const CANONICAL_ROUTES = [
     canonicalUrl: 'https://laxmienterprises.in/',
     category: 'core',
     seoTitle: 'Turnkey Fit-Outs & Architectural Joinery | Laxmi Enterprises',
-    primaryHeading: 'Turnkey Interior Fit-Outs & Architectural Joinery'
+    primaryHeading: 'Carpentry & Furniture Execution for Commercial Projects'
   },
   {
     id: 'about',

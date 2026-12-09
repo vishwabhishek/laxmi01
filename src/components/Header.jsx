@@ -55,7 +55,7 @@ export default function Header() {
                     whiteSpace: "nowrap"
                   }}
                 >
-                  INTERIOR &amp; FURNITURE CONTRACTORS
+                  CARPENTRY &amp; FURNITURE CONTRACTORS
                 </span>
               </div>
             </Link>

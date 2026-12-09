@@ -65,7 +65,7 @@ export default function HomePage() {
                   color: "var(--color--lightest)"
                 }}
               >
-                CORPORATE INTERIOR FIT-OUT &amp; ARCHITECTURAL JOINERY CONTRACTORS · MUMBAI &amp; PAN-INDIA
+                CARPENTRY &amp; FURNITURE CONTRACTORS · MUMBAI
               </div>
               <h1
                 style={{
@@ -78,7 +78,7 @@ export default function HomePage() {
                   fontWeight: 700
                 }}
               >
-                Turnkey Interior Fit-Outs &amp; Architectural Joinery
+                Carpentry &amp; Furniture Execution for Commercial Projects
               </h1>
               <p
                 style={{
@@ -90,52 +90,13 @@ export default function HomePage() {
                   maxWidth: "680px"
                 }}
               >
-                25+ years of site leadership delivering turnkey fit-outs, architectural joinery and modular workstations for EPC contractors, PMCs, corporates and developers.</p>
+                We build furniture, joinery and carpentry work for offices and data centres. GST registered. Projects across India.</p>
               <div>
                 <PrimaryButton to="/contact" variant="lightest" style={{ padding: "0.875rem 2rem", fontSize: "0.9375rem" }}>
                   Get a Quote
                 </PrimaryButton>
               </div>
             </div>
-
-            {/* Right Corner Link Capsule */}
-            <Link
-              to="/portfolio"
-              style={{
-                backgroundColor: "rgba(244, 230, 213, 0.95)",
-                backdropFilter: "blur(12px)",
-                WebkitBackdropFilter: "blur(12px)",
-                color: "var(--color--darkest, #3e3128)",
-                borderRadius: "var(--spacing--xs, 0.75rem)",
-                padding: "2rem",
-                textDecoration: "none",
-                maxWidth: "360px",
-                display: "flex",
-                flexDirection: "column",
-                gap: "1rem",
-                transition: "transform 0.3s ease, box-shadow 0.3s ease",
-                boxShadow: "0 20px 40px rgba(0,0,0,0.2)"
-              }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.transform = "translateY(-4px)";
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.transform = "translateY(0)";
-              }}
-            >
-              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                <span style={{ fontSize: "0.8125rem", textTransform: "uppercase", letterSpacing: "0.1em", fontWeight: 700, color: "#8C5E35" }}>
-                  Enterprise Capability
-                </span>
-                <span style={{ fontSize: "1.25rem" }}>↗</span>
-              </div>
-              <div style={{ fontSize: "1.125rem", fontWeight: 700, lineHeight: "1.3", color: "var(--color--darkest)" }}>
-                Led on-site by our Founder &amp; Principal Supervisor.
-              </div>
-              <p style={{ margin: 0, fontSize: "0.875rem", lineHeight: "1.5", color: "#5c4a3e" }}>
-                GST-registered commercial interior contractor with active pan-India deployment. 16–30 deployable trade-certified craftsmen on call, scalable to 50–100+ tradesmen, with proven delivery across Data Centres, BFSI Facilities, Corporate Headquarters, and Luxury Hospitality projects.
-              </p>
-            </Link>
           </div>
         </div>
       </section>
