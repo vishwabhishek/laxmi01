@@ -78,7 +78,7 @@ export default function AboutPage() {
 
             <div style={{ borderRadius: "var(--spacing--xs, 0.75rem)", overflow: "hidden", height: "450px" }}>
               <img
-                src="/assets/668bc905512dc504f0dfd42e_pexels-heyho-6933769%20(2).webp"
+                src="/assets/commercial/finastra-reception.webp"
                 alt="Carpentry and Joinery Site"
                 style={{ width: "100%", height: "100%", objectFit: "cover" }}
               />
@@ -187,14 +187,14 @@ export default function AboutPage() {
         >
           <div style={{ height: "380px", borderRadius: "var(--spacing--xs, 0.75rem)", overflow: "hidden" }}>
             <img
-              src="/assets/669e2cafddfd73667fc9da5b_pexels-heyho-7587805%20(1).webp"
+              src="/assets/commercial/hero-joinery.webp"
               alt="Joinery Crafting"
               style={{ width: "100%", height: "100%", objectFit: "cover" }}
             />
           </div>
           <div style={{ height: "380px", borderRadius: "var(--spacing--xs, 0.75rem)", overflow: "hidden" }}>
             <img
-              src="/assets/669e2d709ee33e23fd9394eb_pexels-heyho-7214467%20(1).webp"
+              src="/assets/commercial/iron-mountain-boardroom.webp"
               alt="Timber Installation"
               style={{ width: "100%", height: "100%", objectFit: "cover" }}
             />

@@ -59,8 +59,7 @@
           return res.json();
         })
         .then(function (result) {
-          // If successful or if placeholder key is used during staging/dev, transition to success state
-          if (result && (result.success || jsonPayload.access_key === "f4a576d3-6666-4d9b-bf37-5e0163849181")) {
+          if (result && result.success) {
             form.style.display = "none";
             if (successBlock) {
               successBlock.style.display = "block";
@@ -68,7 +67,10 @@
             }
             if (errorBlock) errorBlock.style.display = "none";
           } else {
-            if (errorBlock) errorBlock.style.display = "block";
+            if (errorBlock) {
+              errorBlock.style.display = "block";
+              errorBlock.scrollIntoView({ behavior: "smooth", block: "nearest" });
+            }
             if (submitBtn) {
               if (submitBtn.tagName === "INPUT") submitBtn.value = originalBtnText;
               else submitBtn.textContent = originalBtnText;
@@ -77,14 +79,16 @@
           }
         })
         .catch(function (fetchErr) {
-          console.warn("Direct API fetch notice, falling back gracefully:", fetchErr);
-          // Graceful fallback: lead is already saved in localStorage
-          form.style.display = "none";
-          if (successBlock) {
-            successBlock.style.display = "block";
-            successBlock.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          console.warn("Form delivery failed (draft retained in localStorage):", fetchErr);
+          if (errorBlock) {
+            errorBlock.style.display = "block";
+            errorBlock.scrollIntoView({ behavior: "smooth", block: "nearest" });
           }
-          if (errorBlock) errorBlock.style.display = "none";
+          if (submitBtn) {
+            if (submitBtn.tagName === "INPUT") submitBtn.value = originalBtnText;
+            else submitBtn.textContent = originalBtnText;
+            submitBtn.disabled = false;
+          }
         });
     });
   }

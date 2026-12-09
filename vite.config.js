@@ -55,7 +55,7 @@ function cleanUrlsPlugin() {
           return;
         }
         const url = req.url ? req.url.split('?')[0] : '';
-        if (url && !url.includes('.') && !url.startsWith('/@') && !url.startsWith('/__')) {
+        if (url && !url.includes('.') && !url.startsWith('/@') && !url.startsWith('/__vite')) {
           const clean = url.endsWith('/') ? url.slice(0, -1) : url;
           if (clean) {
             const htmlPath = path.join(__dirname, clean, 'index.html');
@@ -87,7 +87,7 @@ function cleanUrlsPlugin() {
           return;
         }
         const url = req.url ? req.url.split('?')[0] : '';
-        if (url && !url.includes('.') && !url.startsWith('/@') && !url.startsWith('/__')) {
+        if (url && !url.includes('.') && !url.startsWith('/@') && !url.startsWith('/__vite')) {
           const clean = url.endsWith('/') ? url.slice(0, -1) : url;
           if (clean) {
             const htmlPath = path.join(__dirname, 'dist', clean, 'index.html');

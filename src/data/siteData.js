@@ -32,7 +32,7 @@ export const services = [
     "summary": "Hotels, restaurants, retail, banks and institutions, coordinated with MEP and HVAC to meet launch dates.",
     "description": "Complete interior execution for hotels, restaurants, flagship retail and bank branches, coordinated with MEP, HVAC and project managers to meet launch dates.",
     "subheading": "Turnkey interiors for hospitality and retail",
-    "heroImage": "/assets/6695161351f2fa07d3842571_pexels-heyho-7018822.webp",
+    "heroImage": "/assets/commercial/hero-hospitality.webp",
     "capabilities": [
       { "num": "01", "title": "Turnkey Commercial Interiors", "desc": "Single-point contracting across architectural joinery, partitions, MEP coordination, and floor handover." },
       { "num": "02", "title": "Retail Fixtures & Display Joinery", "desc": "Millimeter-tolerance retail displays, cash counters, perimeter shelving, and acrylic display vitrines." },
@@ -42,10 +42,10 @@ export const services = [
       { "num": "06", "title": "Off-Peak & Night-Shift Deployment", "desc": "Flexible multi-shift deployment to execute live retail and hospitality fit-outs without downtime." }
     ],
     "gallery": [
-      "/assets/66968f657e4684f9de38ac8d_pexels-heyho-6284228.webp",
-      "/assets/66968f6bacdd554c9b6decad_pexels-heyho-6758534.webp",
-      "/assets/66968f6e839285643db2bf7a_pexels-heyho-6958128.webp",
-      "/assets/66968f71771fde0ba8427dd6_pexels-heyho-6758529.webp"
+      "/assets/commercial/aclub-cafeteria.webp",
+      "/assets/4life/WA0021.webp",
+      "/assets/commercial/hero-hospitality.webp",
+      "/assets/commercial/finastra-reception.webp"
     ]
   },
   {

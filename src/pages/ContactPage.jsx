@@ -109,7 +109,7 @@ export default function ContactPage() {
               {/* Workshop Photo */}
               <div style={{ borderRadius: "var(--spacing--xs, 0.75rem)", overflow: "hidden", height: "260px" }}>
                 <img
-                  src="/assets/669e30930153db0a0283d162_pexels-heyho-7147290%20(1).webp"
+                  src="/assets/commercial/hero-boardroom.webp"
                   alt="Laxmi Enterprises Consultation Desk"
                   style={{ width: "100%", height: "100%", objectFit: "cover" }}
                 />

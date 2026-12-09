@@ -28,7 +28,7 @@ export default function HomePage() {
               position: "absolute",
               inset: 0,
               backgroundImage:
-                "linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.45)), url('/assets/668bc905512dc504f0dfd42e_pexels-heyho-6933769%20(2).webp')",
+                "linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.45)), url('/assets/commercial/hero-boardroom.webp')",
               backgroundSize: "cover",
               backgroundPosition: "center",
               zIndex: 1
